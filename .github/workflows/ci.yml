@@ -1,11 +1,11 @@
-name : CI
+name: CI
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
-  runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
   steps:
     - uses: actions/checkout@v3
     - name: Set up Python 3.11
@@ -24,4 +24,3 @@ on:
       run: |
         source .venv/bin/activate
         pytest
-        
